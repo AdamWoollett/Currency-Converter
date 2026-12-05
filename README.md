@@ -15,5 +15,8 @@ Currency-Converter-Python/
 └─ exchange_rates.py       # Separate file that contains the exchange rates.
 ```
 
+## Dependencies
+- Python 3.12 or later version
+
 ## Installation
 Download the project files to a directory on your computer. Python needs to be installed on your computer. The file can then be run from a Command Line Interface opened in the directory where the files are stored and typing ```python Currency_Converterr.py``` into the command line.
